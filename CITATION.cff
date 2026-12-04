@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "imu-ssl-pretrain: self-supervised contrastive pretraining for wearable IMU with few-shot activity recognition"
+message: If you use this software, please cite it and the method papers listed in the README.
+type: software
+authors:
+  - family-names: Liu
+    given-names: Zijun
+license: MIT
+version: 0.1.0
+repository-code: "https://github.com/liuzijunnn-ops/imu-ssl-pretrain"
+date-released: "2026-12-04"
